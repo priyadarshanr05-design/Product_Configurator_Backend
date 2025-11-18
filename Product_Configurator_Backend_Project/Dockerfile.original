@@ -1,0 +1,17 @@
+﻿# Build stage
+FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
+WORKDIR /app
+COPY Product_Configurator_Backend.csproj ./
+RUN dotnet restore
+COPY . ./
+RUN dotnet publish -c Release -o out
+
+# Runtime stage
+FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS runtime
+WORKDIR /app
+
+# Copy published output
+COPY --from=build /app/out ./
+
+EXPOSE 7263
+ENTRYPOINT ["dotnet", "Product_Configurator_Backend.dll"]

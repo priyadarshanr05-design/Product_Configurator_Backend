@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|d:\\priyadarshan\\deployments\\prcfg_centralauth\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|d:\\priyadarshan\\deployments\\prcfg_centralauth\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|d:\\priyadarshan\\deployments\\prcfg_centralauth\\models\\superadmin\\adminsbydomain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|solutionrelative:models\\superadmin\\adminsbydomain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|d:\\priyadarshan\\deployments\\prcfg_centralauth\\product_configurator_backend.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|solutionrelative:product_configurator_backend.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|d:\\priyadarshan\\deployments\\prcfg_centralauth\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|d:\\priyadarshan\\deployments\\prcfg_centralauth\\services\\superadmin\\superadminlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|solutionrelative:services\\superadmin\\superadminlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|d:\\priyadarshan\\deployments\\prcfg_centralauth\\models\\superadmin\\auditlogmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|solutionrelative:models\\superadmin\\auditlogmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|d:\\priyadarshan\\deployments\\prcfg_centralauth\\controllers\\superadmin\\superadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|solutionrelative:controllers\\superadmin\\superadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|d:\\priyadarshan\\deployments\\prcfg_centralauth\\models\\internaldomain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FBB8186-7024-4FAF-828B-7BF5E08E3CEC}|Product_Configurator_Backend.csproj|solutionrelative:models\\internaldomain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T14:21:06.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-10T14:18:37.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminsByDomain.cs",
+              "DocumentMoniker": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Models\\SuperAdmin\\AdminsByDomain.cs",
+              "RelativeDocumentMoniker": "Models\\SuperAdmin\\AdminsByDomain.cs",
+              "ToolTip": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Models\\SuperAdmin\\AdminsByDomain.cs",
+              "RelativeToolTip": "Models\\SuperAdmin\\AdminsByDomain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T14:12:51.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product_Configurator_Backend",
+              "DocumentMoniker": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Product_Configurator_Backend.csproj",
+              "RelativeDocumentMoniker": "Product_Configurator_Backend.csproj",
+              "ToolTip": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Product_Configurator_Backend.csproj",
+              "RelativeToolTip": "Product_Configurator_Backend.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-10T14:00:40.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T13:16:25.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuditLogModels.cs",
+              "DocumentMoniker": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Models\\SuperAdmin\\AuditLogModels.cs",
+              "RelativeDocumentMoniker": "Models\\SuperAdmin\\AuditLogModels.cs",
+              "ToolTip": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Models\\SuperAdmin\\AuditLogModels.cs",
+              "RelativeToolTip": "Models\\SuperAdmin\\AuditLogModels.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAywCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T13:15:28.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SuperAdminLogService.cs",
+              "DocumentMoniker": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Services\\SuperAdmin\\SuperAdminLogService.cs",
+              "RelativeDocumentMoniker": "Services\\SuperAdmin\\SuperAdminLogService.cs",
+              "ToolTip": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Services\\SuperAdmin\\SuperAdminLogService.cs",
+              "RelativeToolTip": "Services\\SuperAdmin\\SuperAdminLogService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T13:14:52.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InternalDomain.cs",
+              "DocumentMoniker": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Models\\InternalDomain.cs",
+              "RelativeDocumentMoniker": "Models\\InternalDomain.cs",
+              "ToolTip": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Models\\InternalDomain.cs",
+              "RelativeToolTip": "Models\\InternalDomain.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowBgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:51:46.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SuperAdminController.cs",
+              "DocumentMoniker": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Controllers\\SuperAdmin\\SuperAdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SuperAdmin\\SuperAdminController.cs",
+              "ToolTip": "D:\\Priyadarshan\\Deployments\\PrCfg_CentralAuth\\Controllers\\SuperAdmin\\SuperAdminController.cs",
+              "RelativeToolTip": "Controllers\\SuperAdmin\\SuperAdminController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAIwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:49:45.314Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

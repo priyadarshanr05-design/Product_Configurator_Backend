@@ -1,0 +1,28 @@
+[
+  {
+    "Name": "Model_Request",
+    "Projects": [
+      {
+        "Path": "Product_Configurator_Backend.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Product_Configurator_Model_Request\\Product_Configurator_Model_Request.csproj",
+        "Action": "Start"
+      }
+    ]
+  },
+  {
+    "Name": "QuoteRequest",
+    "Projects": [
+      {
+        "Path": "Product_Configurator_Backend.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Product_Configurator_Quote\\Product_Configurator_Quote.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

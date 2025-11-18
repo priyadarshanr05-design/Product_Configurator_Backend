@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Node / React Frontend
+node_modules/
+dist/
+build/
+
+# OS / Editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp

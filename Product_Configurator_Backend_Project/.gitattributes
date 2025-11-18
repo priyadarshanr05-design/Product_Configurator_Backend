@@ -1,0 +1,8 @@
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# Force CRLF on Windows for specific files if needed
+*.cs     text eol=crlf
+*.js     text eol=lf
+*.css    text eol=lf
+*.html   text eol=lf

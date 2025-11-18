@@ -1,0 +1,81 @@
+name: .NET 9 Build + Test + SonarCloud
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-and-analyze:
+    runs-on: windows-latest
+
+    steps:
+      # 1. Checkout main project (GITHUB_TOKEN works automatically)
+      - name: Checkout Main Project
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          path: Product_Configurator_Backend
+
+      # 2. Checkout test project using PAT
+      - name: Checkout Test Project
+        uses: actions/checkout@v4
+        with:
+          repository: priyadarshanr05-design/Product_Configurator_Backend.Test
+          path: Product_Configurator_Backend.Test
+          token: ${{ secrets.PAT_TOKEN }}
+
+      # 3. Setup .NET 9
+      - name: Setup .NET 9
+        uses: actions/setup-dotnet@v3
+        with:
+          dotnet-version: '9.0.x'
+
+      # 4. Setup Java 17 for SonarScanner
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: 17
+          distribution: 'zulu'
+
+      # 5. Install SonarScanner
+      - name: Install SonarScanner
+        run: dotnet tool install --global dotnet-sonarscanner
+
+      # 6. Begin SonarCloud Analysis (point to solution file)
+      - name: Begin SonarCloud Analysis
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        run: |
+          dotnet-sonarscanner begin `
+            /k:"priyadarshanr05-design_Product_Configurator_Backend" `
+            /o:"priyadarshanr05-design" `
+            /d:sonar.login="${{ secrets.SONAR_TOKEN }}" `
+            /d:sonar.cs.opencover.reportsPaths="Product_Configurator_Backend.Test/coverage/**/coverage.opencover.xml" `
+            
+
+      # 7. Restore dependencies
+      - name: Restore Solution
+        run: dotnet restore Product_Configurator_Backend/Product_Configurator_Backend.sln
+
+      # 8. Build solution
+      - name: Build Solution
+        run: dotnet build Product_Configurator_Backend/Product_Configurator_Backend.sln --no-restore
+
+      # 9. Run tests and collect coverage
+      - name: Run Tests
+        run: |
+          dotnet test Product_Configurator_Backend.Test/Product_Configurator_Backend.Test.csproj `
+            --no-build `
+            --logger "trx;LogFileName=test_results.trx" `
+            --collect:"XPlat Code Coverage" `
+            --results-directory Product_Configurator_Backend.Test/coverage
+
+      # 10. End SonarCloud Analysis
+      - name: End SonarCloud Analysis
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        run: dotnet-sonarscanner end /d:sonar.login="${{ secrets.SONAR_TOKEN }}"

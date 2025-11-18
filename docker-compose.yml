@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  product_configurator_db:
+    image: mysql:8.0
+    container_name: product_configurator_db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: pass
+      MYSQL_DATABASE: product_configurator_centralauth
+    ports:
+      - "3308:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+    networks:
+      - shared_network
+
+  product_configurator_backend:
+    build:
+      context: Product_Configurator_Backend_Project
+      dockerfile: Dockerfile
+    image: productconfiguratorbackend
+    container_name: product_configurator_backend
+    depends_on:
+      - product_configurator_db
+    environment:      
+      ConnectionStrings__DefaultConnection: "server=product_configurator_db;port=3306;database=product_configurator_centralauth;user=root;password=pass;"
+    ports:
+      - "5000:8080"
+      - "5001:8081"
+    networks:
+      - shared_network
+
+volumes:
+  db_data:
+
+networks:
+  shared_network:
+    external: true
